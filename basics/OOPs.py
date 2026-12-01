@@ -54,7 +54,7 @@ class Atm:
         user_pin = int(input("enter your current pin: "))
 
         if(user_pin==self.pin):
-            print("your current balance: ",self,self.balance)
+            print("your current balance: ",self.balance)
         else:
             print("Wrong Pin!!")
 
